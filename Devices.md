@@ -1,0 +1,16 @@
+# Success
+|     Device    |   Device Id   |    Notes   |
+| ------------- | ------------- | ----------- |
+| Medion Life+ Smart Plug S85225 | 77180230[mac] | Firmware 1.0.0 |   
+| Medion Life+ Smart Plug S85225 | 77180230[mac] | Firmware 1.0.0 |
+| Medion Life+ Smart Plug S85225 | 77180230[mac] | Firmware 1.0.0 |
+
+# Failures
+|     Device    |   Device Id   |    Notes   |
+| ------------- | ------------- | ----------- |
+| Mirabella Genio Wi-Fi Dim Bulb | 14682127[mac] | Firmware 1.0.0 |   
+
+# Bricks
+|     Device    |   Device Id   |   Notes   |
+| ------------- | ------------- | ----------- |
+| Medion Life+ Smart Plug S85225 | 77180230[mac] | Firmware 1.1.0 | 
