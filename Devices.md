@@ -8,7 +8,7 @@
 # Failures
 |     Device    |   Device Id   |    Notes   |
 | ------------- | ------------- | ----------- |
-| Mirabella Genio Wi-Fi Dim Bulb | 14682127[mac] | Firmware 1.0.0 |   
+| [Mirabella Genio Wi-Fi Dim Bulb](https://github.com/drushbrook/mocktuyacloud/wiki/Genio-Wifi-Dimmable) | 14682127[mac] | Firmware 1.0.0 |   
 
 # Bricks
 |     Device    |   Device Id   |   Notes   |
