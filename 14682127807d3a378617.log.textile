@@ -1,0 +1,78 @@
+pi@raspberrypi:~/src/mocktuyacloud $ ./ota-firmware.sh
+Creating network at tuya_mdev_test
+WARN: brmfmac driver doesn't work properly with virtual interfaces and
+      it can cause kernel panic. For this reason we disallow virtual
+      interfaces for your adapter.
+      For more info: https://github.com/oblique/create_ap/issues/203
+WARN: Your adapter does not fully support AP virtual interface, enabling --no-virt
+Config dir: /tmp/create_ap.wlan0.conf.ipq3YNY8
+PID: 1037
+No Internet sharing
+hostapd command-line interface: hostapd_cli -p /tmp/create_ap.wlan0.conf.ipq3YNY8/hostapd_ctrl
+Configuration file: /tmp/create_ap.wlan0.conf.ipq3YNY8/hostapd.conf
+Failed to create interface mon.wlan0: -95 (Operation not supported)
+wlan0: Could not connect to kernel driver
+Using interface wlan0 with hwaddr b8:27:eb:c4:1f:ad and ssid "tuya_mdev_test"
+wlan0: interface state UNINITIALIZED->ENABLED
+wlan0: AP-ENABLED
+[INFO] [1/23/2019, 12:42:12 PM] MockTuyaApi: server started on 192.168.12.1 port 80
+[INFO] [1/23/2019, 12:42:12 PM] MockTuyaMQTT: mqtt started on 192.168.12.1 port 1883
+[INFO] [1/23/2019, 12:42:12 PM] MockTuyaCloud: found device 14682127807d3a378617 at 172.28.5.145
+[INFO] [1/23/2019, 12:42:12 PM] MockTuyaCloud: moving 14682127807d3a378617 to tuya_mdev_test
+[INFO] [1/23/2019, 12:42:17 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:42:17 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:42:19 PM] TuyaLink: Sending SmartLink data packets
+wlan0: STA 80:7d:3a:37:86:17 IEEE 802.11: associated
+wlan0: AP-STA-CONNECTED 80:7d:3a:37:86:17
+wlan0: STA 80:7d:3a:37:86:17 RADIUS: starting accounting session 5C48611B-00000000
+wlan0: STA 80:7d:3a:37:86:17 WPA: pairwise key handshake completed (WPA)
+wlan0: STA 80:7d:3a:37:86:17 WPA: group key handshake completed (WPA)
+[DEBUG] [1/23/2019, 12:42:22 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:42:27 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:42:27 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:42:29 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:42:33 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:42:38 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:42:38 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:42:40 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:42:43 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:42:48 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:42:48 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:42:50 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:42:53 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:42:58 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:42:58 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:43:00 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:43:04 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:43:09 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:43:09 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:43:11 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:43:14 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:43:19 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:43:19 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:43:21 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:43:24 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:43:29 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:43:29 PM] TuyaLink: Sending SmartLink initialization packets
+wlan0: STA 80:7d:3a:37:86:17 IEEE 802.11: disassociated
+wlan0: AP-STA-DISCONNECTED 80:7d:3a:37:86:17
+wlan0: STA 80:7d:3a:37:86:17 IEEE 802.11: associated
+wlan0: STA 80:7d:3a:37:86:17 IEEE 802.11: disassociated
+[DEBUG] [1/23/2019, 12:43:31 PM] TuyaLink: Sending SmartLink data packets
+wlan0: STA 80:7d:3a:37:86:17 IEEE 802.11: associated
+wlan0: AP-STA-CONNECTED 80:7d:3a:37:86:17
+wlan0: STA 80:7d:3a:37:86:17 RADIUS: starting accounting session 5C48611B-00000002
+wlan0: STA 80:7d:3a:37:86:17 WPA: pairwise key handshake completed (WPA)
+wlan0: STA 80:7d:3a:37:86:17 WPA: group key handshake completed (WPA)
+[DEBUG] [1/23/2019, 12:43:35 PM] TuyaLink: Finished sending packets.
+[INFO] [1/23/2019, 12:43:40 PM] MockTuyaCloud: prompting unlinked devices to connect to the network
+[DEBUG] [1/23/2019, 12:43:40 PM] TuyaLink: Sending SmartLink initialization packets
+[DEBUG] [1/23/2019, 12:43:41 PM] TuyaLink: Sending SmartLink data packets
+[DEBUG] [1/23/2019, 12:43:45 PM] TuyaLink: Finished sending packets.
+^Cwlan0: interface state ENABLED->DISABLED
+wlan0: AP-STA-DISCONNECTED 80:7d:3a:37:86:17
+wlan0: AP-DISABLED
+
+pi@raspberrypi:~/src/mocktuyacloud $ nl80211: deinit ifname=wlan0 disabled_11b_rates=0
+
+Doing cleanup.. done
